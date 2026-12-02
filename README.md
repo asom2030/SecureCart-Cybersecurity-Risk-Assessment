@@ -52,3 +52,16 @@ A simulated cybersecurity risk assessment for SecureCart, a fictional Saudi e-co
 ## Disclaimer
 
 This is a simulated portfolio project for educational and professional development purposes. Results are hypothetical, and control mapping is illustrative, not an official compliance audit.
+## Project Screenshots
+
+### Cybersecurity Risk Dashboard
+
+![Risk Dashboard](Screenshots/risk-dashboard.png)
+
+### Cybersecurity Risk Matrix
+
+![Risk Matrix](Screenshots/risk-matrix.png)
+
+### Executive Summary
+
+![Executive Summary](Screenshots/executive-summary.png)
